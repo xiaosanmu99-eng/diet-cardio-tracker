@@ -1,0 +1,25 @@
+{
+  "name": "饮食、饮水与有氧消耗追踪看板",
+  "short_name": "健康看板",
+  "description": "食堂食材搭配、热量缺口、饮水与有氧消耗追踪",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#F7F8FA",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
